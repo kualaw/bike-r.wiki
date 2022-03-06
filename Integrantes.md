@@ -8,6 +8,6 @@
 
 > Tenho 19 anos, Curso Ciências da computação no Mackenzie e estou no 4 semestre.  
 
-* place holder 3
-> placeholdertext
+* Nicolas Alteia Telles
+> Tenho 21 anos, curso ciência da computação no Mackenzie, atualmente no 4 semestre.
 

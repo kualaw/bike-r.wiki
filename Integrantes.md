@@ -3,12 +3,12 @@
 .
 .
 
--place holder 2
+- place holder 2
 .
 .
 .
 
--place holder 3
+- place holder 3
 .
 .
 .

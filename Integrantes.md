@@ -1,12 +1,12 @@
- - place holder
-.
-.
-.
+*   Rodrygo Rogerio Vasconcellos
 
-- Guilherme Crosera Lobo
-. Tenho 19 anos, Curso Ciências da computação no Mackenzie e estou no 4 semestre.  
+> Aluno de Ciência da Computação no Mackenzie, cursando o 4° semestre. 
 
-- place holder 3
-.
-.
-.
+
+
+*  Guilherme Crosera Lobo
+> Tenho 19 anos, Curso Ciências da computação no Mackenzie e estou no 4 semestre.  
+
+* place holder 3
+> placeholdertext
+

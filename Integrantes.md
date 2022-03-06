@@ -1,6 +1,6 @@
 *   Rodrygo Rogerio Vasconcellos
 
-> Aluno de Ciência da Computação no Mackenzie, cursando o 4° semestre. 
+> Aluno de Ciência da Computação no Mackenzie, cursando o 4° semestre. Este curso é minha primeira interação com o mundo da computação, passo meu tempo livre envolvido em jogos online e lendo dês de noticias diversas até mangas japoneses.  
 
 
 

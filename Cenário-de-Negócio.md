@@ -71,12 +71,12 @@
 - O aplicativo informa o valor a ser pago. 
 
 
-# -Cadastro do cliente
+# |Cadastro do cliente
 > Cliente é cadastrado no aplicativo
 
 ![image](https://user-images.githubusercontent.com/101070201/157515173-111c6d1e-81af-4bb8-ba39-145b16d1a694.png)
 
-# -Aluguel da Bicicleta - Uso do aplicativo
+# |Aluguel da Bicicleta - Uso do aplicativo
 > Cliente aluga a bicicleta 
 
 ![image](https://user-images.githubusercontent.com/101070201/157522173-8aa7afcd-8767-4ecd-8ac2-ef04d4c18531.png)

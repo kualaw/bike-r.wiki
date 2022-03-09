@@ -3,7 +3,7 @@
 > Aluguel de bicicletas, através de um aplicativo que o usuário se cadastra e vai até um posto espalhado pela cidade.  
 
 
-## 2) Definir as fronteiras do negócio a ser modelado.
+# 2) Definir as fronteiras do negócio a ser modelado.
 
 > As Bicicletas e os postos serão adquiridos através parcerias com terceiros(governo ou empresas).
 
@@ -18,7 +18,7 @@
 > Em caso de furto ou danificar as Bicicletas será cobrado uma multa. Além disso haverão câmeras nos Postos para prevenir furtos.    
         
 
-3) Liste as atividades de negócio.
+# 3) Liste as atividades de negócio.
 
 > Cliente 
 
@@ -48,7 +48,7 @@
 
 - Administra o Financeiro.      
 
-4) Identifique as informações de entrada e saída de cada atividade de negócio
+# 4) Identifique as informações de entrada e saída de cada atividade de negócio
 
 > Entrada
 

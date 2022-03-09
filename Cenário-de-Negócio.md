@@ -1,9 +1,9 @@
-1) Analise o cenário de negócio do tema de projeto escolhido pelo seu grupo
+# 1) Analise o cenário de negócio do tema de projeto escolhido pelo seu grupo
 
 > Aluguel de bicicletas, através de um aplicativo que o usuário se cadastra e vai até um posto espalhado pela cidade.  
 
 
-2) Definir as fronteiras do negócio a ser modelado.
+## 2) Definir as fronteiras do negócio a ser modelado.
 
 > As Bicicletas e os postos serão adquiridos através parcerias com terceiros(governo ou empresas).
 

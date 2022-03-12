@@ -1,0 +1,1 @@
+Tenho 21 anos, cursando Ciência da Computação no Mackenzie

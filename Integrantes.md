@@ -11,3 +11,5 @@
 * Nicolas Alteia Telles
 > Tenho 21 anos, curso ciência da computação no Mackenzie, atualmente no 4 semestre. Pretendo desenvolver, provavelmente através de jogos, algo que de mais acessibilidade para crianças deficientes estudarem.
 
+*Fernando Bastos Arbache
+>Tenho 21 anos, curso Ciência da Computação no Mackenzie

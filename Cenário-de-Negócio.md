@@ -39,7 +39,7 @@
 
 - Fornecem funcionários para efetuar a manutenção dos postos / bicicletas.    
 
-- Consulta informações relevantes do negócio, como números de usuários, quantidade e tempo de aluguel, relatórios financeiros...
+- Consulta informações relevantes do negócio, como números de usuários, quantidade e tempo de aluguel...
 
 
 > Bike-r

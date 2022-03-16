@@ -20,64 +20,64 @@
 
 # 3) Liste as atividades de negócio.
 
-> Cliente 
+- Cliente 
 
-- Se cadastra no aplicativo, informando seus dados pessoais e financeiros.
+> Se cadastra no aplicativo, informando seus dados pessoais e financeiros.
 
-- Consulta seu histórico de uso / pagamentos.    
+> Consulta seu histórico de uso / pagamentos.    
 
-- Solicita o aluguel da Bicicleta e as estações na sua área. 
+> Solicita o aluguel da Bicicleta e as estações na sua área. 
 
-- Faz o uso da Bicicleta. 
+> Faz o uso da Bicicleta. 
 
-- Devolução da Bicicleta.
+> Devolução da Bicicleta.
 
  
-> Empresas parceiras / Governo
+- Empresas parceiras / Governo
 
-- Fornecem as Bicicletas e os postos de retirada.
+> Fornecem as Bicicletas e os postos de retirada.
 
-- Fornecem funcionários para efetuar a manutenção dos postos / bicicletas.    
+> Fornecem funcionários para efetuar a manutenção dos postos / bicicletas.    
 
-- Consulta informações relevantes do negócio, como números de usuários, quantidade e tempo de aluguel...
+> Consulta informações relevantes do negócio, como números de usuários, quantidade e tempo de aluguel...
 
 
-> Bike-r
+- Bike-r
 
-- Fornece o aplicativo que gerencia as ações de aluguel das Bicicletas.  
+> Fornece o aplicativo que gerencia as ações de aluguel das Bicicletas.  
 
-- Administra o Financeiro.      
+> Administra o Financeiro.      
 
 # 4) Identifique as informações de entrada e saída de cada atividade de negócio
 
-> Entrada
+- Entrada
 
-- O cliente se cadastra.
+> O cliente se cadastra.
 
-- O cliente solicita o aluguel da Bicicleta.
+> O cliente solicita o aluguel da Bicicleta.
 
-- O cliente requisita a devolução da Bicicleta. 
+> O cliente requisita a devolução da Bicicleta. 
 
-- O cliente Devolve a bicicleta.
+> O cliente Devolve a bicicleta.
 
-- O cliente realiza o pagamento.
+> O cliente realiza o pagamento.
 
-> Saída
+- Saída
 
-- O aplicativo libera a bicicleta.
+> O aplicativo libera a bicicleta.
 
-- O aplicativo retorna um posto próximo disponível.
+> O aplicativo retorna um posto próximo disponível.
 
-- O aplicativo informa o valor a ser pago. 
+> O aplicativo informa o valor a ser pago. 
 
 
 # |Cadastro do cliente
-> Cliente é cadastrado no aplicativo
+- Cliente é cadastrado no aplicativo
 
 ![image](https://user-images.githubusercontent.com/101070201/157515173-111c6d1e-81af-4bb8-ba39-145b16d1a694.png)
 
 # |Aluguel da Bicicleta - Uso do aplicativo
-> Cliente aluga a bicicleta 
+- Cliente aluga a bicicleta 
 
 ![image](https://user-images.githubusercontent.com/101070201/157522173-8aa7afcd-8767-4ecd-8ac2-ef04d4c18531.png)
 

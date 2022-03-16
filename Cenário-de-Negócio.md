@@ -9,7 +9,7 @@
 
 > O lucro das empresas parceiras será por meio de patrocínio(nome da marca na Bicicleta) ou uma porcentagem dos lucros.  
 
-> Os clientes acessarão as Bicicletas por meio de um aplicativo(gratuito), no qual se registrarão e cadastrarão um cartão para efetuar o pagamento. O pagamento será baseado no tempo de uso (horas/minutos) + uma taxa base.
+> Os clientes acessarão as Bicicletas por meio de um aplicativo(gratuito), no qual se registrarão e cadastrarão um cartão para efetuar o pagamento. O pagamento será baseado no tempo de uso (horas/minutos) + uma taxa base onde o usuário irá definir o tempo de uso antes de retirar a bicicleta, extensões de tempo serão possíveis após o pagamento das horas já usadas.
 
 > Para alugar a Bicicleta o cliente acessará o aplicativo, no qual o informará qual o posto mais próximo para o aluguel da Bicicleta. No posto o cliente solicitará o serviço pelo aplicativo indicando em qual posto ele se encontra, com isso um sinal será enviado para a maquina que liberará a Bicicleta. Cada Bicicleta possui uma identificação(numero), logo após ele solicitar a Bicicleta ele será informado do número da sua Bicicleta, e assim que retirar do posto será cobrado a taxa inicial e iniciará a contagem do tempo.
 

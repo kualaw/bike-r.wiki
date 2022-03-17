@@ -1,9 +1,9 @@
 # Caso de uso
 ## Atores dos casos de uso
-> Usuário: Pessoa na qual aluga a bicicleta.
-> Empresa Parceira: São empresas que anunciam seus postos de bicicletas no aplicativos, para que os usuários aluguem as bicicletas.
-> Bike-R: Intermediário entre os usuários e as empresas parceiras, e gerencia os componentes envolvidos nas transações.
-> Banco: Entidade responsável pelos pagamentos.
+A. Usuário: Pessoa na qual aluga a bicicleta.
+B. Empresa Parceira: São empresas que anunciam seus postos de bicicletas no aplicativos, para que os usuários aluguem as bicicletas.
+C. Bike-R: Intermediário entre os usuários e as empresas parceiras, e gerencia os componentes envolvidos nas transações.
+D. Banco: Entidade responsável pelos pagamentos.
 
 ## Dicionário de dados utilizados pelo sistema
 1. Cadastro do usuário: Nome do usuário, CPF, informações bancárias.

@@ -43,7 +43,7 @@
 ![image](https://user-images.githubusercontent.com/101070201/158861284-8d83bbe9-4dda-4326-8b8d-366221918569.png)
 
 # Caso de uso excede tempo estimado
-## 
+* Caso de uso principal até item H.
 ![image](https://user-images.githubusercontent.com/101070201/158861331-d72d1c42-39c0-4f3c-b884-24470b4a5ebe.png)
 
 # Caso de uso principal Empresa parceira

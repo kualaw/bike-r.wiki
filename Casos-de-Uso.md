@@ -5,6 +5,19 @@
 > Bike-R: Intermediário entre os usuários e as empresas parceiras, e gerencia os componentes envolvidos nas transações.
 > Banco: Entidade responsável pelos pagamentos.
 
+## Dicionário de dados utilizados pelo sistema
+> Cadastro do usuário: Nome do usuário, CPF, informações bancárias.
+> Cadastro de empresa: Nome da empresa, CNPJ, informações bancárias, localizações dos seus postos, tipo de bicicletas, taxa de uso das bicicletas, acesso ao sistema da empresa parceira.
+> Localização do usuário: Geolocalização do usuário por GPS.
+> Localização dos Postos: Disponibilidade de postos próximos ao usuário.
+> Quantidade de bicicletas: Disponibilidade de bicicletas no posto. 
+> Requisição para Liberação da bicicleta: requisição para a empresa parceira da bicicleta.
+> Resultado da Requisição de liberação da bicicleta: por código QR.
+> Timer do aluguel: Começa com uma taxa fixa, 
+> Requisição bancária: Pedido para o banco do usuário.
+> Resultado da requisição bancária: Aprovação ou não do crédito para aluguel da bicicleta.
+
+
 # Caso de uso principal 
 ##
 ![image](https://user-images.githubusercontent.com/101070201/158861201-61377eef-999f-40da-ae0a-bd1d5f531855.png)

@@ -24,24 +24,21 @@
 * A) Usuário ->Cadastra: Usuário coloca suas informações no sistema (ação 1).
 * B) Usuário ->Informa Localização: Usuário diz onde se encontra através do GPS (ação 2).
 * C) Usuário -> Informa tempo de Uso estimado: Usuário informa quanto tempo estimado ele pretende alugar a bicicleta (ação 6)
-*D) Usuário -> Escanear bicicleta Código QR: Usuário retira a bicicleta através do código QR recebido (ação 7)
-*E) Empresas Parceiras -> Empresa envia a confirmação da liberação (ação 8)
-*F) Bike-R ->Começa timer: Começa o timer, para calculo do preço do uso (ação 9)
-*G) Usuário -> Devolve a bicicleta: Usuário retorna a bicicleta ao posto próximo (ação 10)
-*H) Bike-R -> Para timer: Bike-R para o timer assim que a devolução é feita (ação 10).
-*I) Banco -> Débito aprovado: Usuário efetua o pagamento (ação 11,12).
+* D) Usuário -> Escanear bicicleta Código QR: Usuário retira a bicicleta através do código QR recebido (ação 7)
+* E) Empresas Parceiras -> Empresa envia a confirmação da liberação (ação 8)
+* F) Bike-R ->Começa timer: Começa o timer, para calculo do preço do uso (ação 9)
+* G) Usuário -> Devolve a bicicleta: Usuário retorna a bicicleta ao posto próximo (ação 10)
+* H) Bike-R -> Para timer: Bike-R para o timer assim que a devolução é feita (ação 10).
+* I) Banco -> Débito aprovado: Usuário efetua o pagamento (ação 11,12).
 
 ![image](https://user-images.githubusercontent.com/101070201/158861201-61377eef-999f-40da-ae0a-bd1d5f531855.png)
 
 # Caso de uso débito negado
->
-*
-*
-*
-*
-*
-*
-*
+> Caso de uso principal até item H.
+* A) Banco -> Débito Negado: Envia mensagem de débito negado para o sistema.
+* B)Bike-r -> Débito Negado: envia mensagem de débito negado para usuário.
+* C) Bike-r -> Valor devido registrado: Armazena o valor da conta (valor do tempo de uso).
+* D) Bike-r -> Conta Trava até Divida ser paga: Congelamento da conta até o pagamento ser feito.
 
 ![image](https://user-images.githubusercontent.com/101070201/158861284-8d83bbe9-4dda-4326-8b8d-366221918569.png)
 

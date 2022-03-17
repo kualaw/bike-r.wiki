@@ -1,3 +1,10 @@
+# Caso de uso
+## Atores dos casos de uso
+> Usuário: Pessoa na qual aluga a bicicleta.
+> Empresa Parceira: São empresas que anunciam seus postos de bicicletas no aplicativos, para que os usuários aluguem as bicicletas.
+> Bike-R: Intermediário entre os usuários e as empresas parceiras, e gerencia os componentes envolvidos nas transações.
+> Banco: Entidade responsável pelos pagamentos.
+
 # Caso de uso principal 
 ![image](https://user-images.githubusercontent.com/101070201/158861201-61377eef-999f-40da-ae0a-bd1d5f531855.png)
 

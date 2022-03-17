@@ -21,20 +21,28 @@
 
 
 # Caso de uso principal 
-* Usuário ->Cadastra: Usuário coloca suas informações no sistema (ação 1).
-* Usuário ->Informa Localização: Usuário diz onde se encontra através do GPS (ação 2).
-* Usuário -> Informa tempo de Uso estimado: Usuário informa quanto tempo estimado ele pretende alugar a bicicleta (ação 6)
-* Usuário -> Escanear bicicleta Código QR: Usuário retira a bicicleta através do código QR recebido (ação 7)
-* Empresas Parceiras -> Empresa envia a confirmação da liberação (ação 8)
-* Bike-R ->Começa timer: Começa o timer, para calculo do preço do uso (ação 9)
-* Usuário -> Devolve a bicicleta: Usuário retorna a bicicleta ao posto próximo (ação 10)
-* Bike-R -> Para timer: Bike-R para o timer assim que a devolução é feita (ação 10).
-* Banco -> Débito aprovado: Usuário efetua o pagamento (ação 11,12).
+*A) Usuário ->Cadastra: Usuário coloca suas informações no sistema (ação 1).
+*B) Usuário ->Informa Localização: Usuário diz onde se encontra através do GPS (ação 2).
+*C) Usuário -> Informa tempo de Uso estimado: Usuário informa quanto tempo estimado ele pretende alugar a bicicleta (ação 6)
+*D) Usuário -> Escanear bicicleta Código QR: Usuário retira a bicicleta através do código QR recebido (ação 7)
+*E) Empresas Parceiras -> Empresa envia a confirmação da liberação (ação 8)
+*F) Bike-R ->Começa timer: Começa o timer, para calculo do preço do uso (ação 9)
+*G) Usuário -> Devolve a bicicleta: Usuário retorna a bicicleta ao posto próximo (ação 10)
+*H) Bike-R -> Para timer: Bike-R para o timer assim que a devolução é feita (ação 10).
+*I) Banco -> Débito aprovado: Usuário efetua o pagamento (ação 11,12).
 
 ![image](https://user-images.githubusercontent.com/101070201/158861201-61377eef-999f-40da-ae0a-bd1d5f531855.png)
 
 # Caso de uso débito negado
-## 
+>
+*
+*
+*
+*
+*
+*
+*
+
 ![image](https://user-images.githubusercontent.com/101070201/158861284-8d83bbe9-4dda-4326-8b8d-366221918569.png)
 
 # Caso de uso excede tempo estimado

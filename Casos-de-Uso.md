@@ -6,16 +6,16 @@
 > Banco: Entidade responsável pelos pagamentos.
 
 ## Dicionário de dados utilizados pelo sistema
-### Cadastro do usuário: Nome do usuário, CPF, informações bancárias.
-### Cadastro de empresa: Nome da empresa, CNPJ, informações bancárias, localizações dos seus postos, tipo de bicicletas, taxa de uso das bicicletas, acesso ao sistema da empresa parceira.
-> Localização do usuário: Geolocalização do usuário por GPS.
-> Localização dos Postos: Disponibilidade de postos próximos ao usuário.
-> Quantidade de bicicletas: Disponibilidade de bicicletas no posto. 
-> Requisição para Liberação da bicicleta: requisição para a empresa parceira da bicicleta.
-> Resultado da Requisição de liberação da bicicleta: por código QR.
-> Timer do aluguel: Começa com uma taxa fixa, 
-> Requisição bancária: Pedido para o banco do usuário.
-> Resultado da requisição bancária: Aprovação ou não do crédito para aluguel da bicicleta.
+1. Cadastro do usuário: Nome do usuário, CPF, informações bancárias.
+2. Cadastro de empresa: Nome da empresa, CNPJ, informações bancárias, localizações dos seus postos, tipo de bicicletas, taxa de uso das bicicletas, acesso ao sistema da empresa parceira.
+3. Localização do usuário: Geolocalização do usuário por GPS.
+4. Localização dos Postos: Disponibilidade de postos próximos ao usuário.
+5. Quantidade de bicicletas: Disponibilidade de bicicletas no posto. 
+6. Requisição para Liberação da bicicleta: requisição para a empresa parceira da bicicleta.
+7. Resultado da Requisição de liberação da bicicleta: por código QR.
+8. Timer do aluguel: Começa com uma taxa fixa, 
+9. Requisição bancária: Pedido para o banco do usuário.
+10. Resultado da requisição bancária: Aprovação ou não do crédito para aluguel da bicicleta.
 
 
 # Caso de uso principal 

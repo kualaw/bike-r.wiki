@@ -6,8 +6,8 @@
 > Banco: Entidade responsável pelos pagamentos.
 
 ## Dicionário de dados utilizados pelo sistema
-> Cadastro do usuário: Nome do usuário, CPF, informações bancárias.\n
-> Cadastro de empresa: Nome da empresa, CNPJ, informações bancárias, localizações dos seus postos, tipo de bicicletas, taxa de uso das bicicletas, acesso ao sistema da empresa parceira.
+### Cadastro do usuário: Nome do usuário, CPF, informações bancárias.
+### Cadastro de empresa: Nome da empresa, CNPJ, informações bancárias, localizações dos seus postos, tipo de bicicletas, taxa de uso das bicicletas, acesso ao sistema da empresa parceira.
 > Localização do usuário: Geolocalização do usuário por GPS.
 > Localização dos Postos: Disponibilidade de postos próximos ao usuário.
 > Quantidade de bicicletas: Disponibilidade de bicicletas no posto. 

@@ -11,15 +11,26 @@
 3. Localização do usuário: Geolocalização do usuário por GPS.
 4. Localização dos Postos: Disponibilidade de postos próximos ao usuário.
 5. Quantidade de bicicletas: Disponibilidade de bicicletas no posto. 
-6. Requisição para Liberação da bicicleta: requisição para a empresa parceira da bicicleta.
-7. Resultado da Requisição de liberação da bicicleta: por código QR.
-8. Timer do aluguel: Começa com uma taxa fixa, 
-9. Requisição bancária: Pedido para o banco do usuário.
-10. Resultado da requisição bancária: Aprovação ou não do crédito para aluguel da bicicleta.
+6. Usuário Informa Tempo estimado de uso: Usuário informa tempo estimado para uso da sua bicicleta.
+7. Requisição para Liberação da bicicleta: requisição para a empresa parceira da bicicleta, por código QR.
+8. Resultado da Requisição de liberação da bicicleta: Aval do requerimento, e liberação da bicicleta.
+9. Timer do aluguel: A partir da liberação da bicicleta (ação 8), começa com uma taxa fixa.
+10. Devolução da bicicleta: Usuário devolve a bicicleta no posto, e o timer finaliza, confirmação da devolução com a localização da bicicleta para a empresa parceira. 
+11. Requisição bancária: Pedido para o banco do usuário.
+12. Resultado da requisição bancária: Aprovação ou não do crédito para aluguel da bicicleta.
 
 
 # Caso de uso principal 
-##
+* Usuário ->Cadastra: Usuário coloca suas informações no sistema (ação 1).
+* Usuário ->Informa Localização: Usuário diz onde se encontra através do GPS (ação 2).
+* Usuário -> Informa tempo de Uso estimado: Usuário informa quanto tempo estimado ele pretende alugar a bicicleta (ação 6)
+* Usuário -> Escanear bicicleta Código QR: Usuário retira a bicicleta através do código QR recebido (ação 7)
+* Empresas Parceiras -> Empresa envia a confirmação da liberação (ação 8)
+* Bike-R ->Começa timer: Começa o timer, para calculo do preço do uso (ação 9)
+* Usuário -> Devolve a bicicleta: Usuário retorna a bicicleta ao posto próximo (ação 10)
+* Bike-R -> Para timer: Bike-R para o timer assim que a devolução é feita (ação 10).
+* Banco -> Débito aprovado: Usuário efetua o pagamento (ação 11,12).
+
 ![image](https://user-images.githubusercontent.com/101070201/158861201-61377eef-999f-40da-ae0a-bd1d5f531855.png)
 
 # Caso de uso débito negado

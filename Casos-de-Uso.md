@@ -53,5 +53,9 @@
 ![image](https://user-images.githubusercontent.com/101070201/158861331-d72d1c42-39c0-4f3c-b884-24470b4a5ebe.png)
 
 # Caso de uso principal Empresa parceira
-## 
+* A) Empresa Parceira -> Cadastra dados da empresa: Empresa se cadastra (Ação 2).
+* B) Bike-r -> Requerimento de validação de Conta: Sistema manda para o banco um requerimento (Ação 11). 
+* C) Empresa Parceira -> Informar Locais de Postos: Informa a localização dos seus postos (Ação 4). 
+* D) Bike-r -> Validar Locais de Postos: Valida se existem os postos e sua qualidade.
+* E) Empresa Parceira -> informar Taxas de Uso: Informa o preço do aluguel das bicicletas e informações fincaneiras.
 ![image](https://user-images.githubusercontent.com/101070201/158861458-5d76741c-c289-4097-ad6d-beb9efe88c22.png)

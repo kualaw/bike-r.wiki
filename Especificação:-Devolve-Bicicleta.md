@@ -5,7 +5,7 @@
 
 | - |  Retira Bicicleta |
 | ------------------- | ------------------- |
-|  ID |  C 03 |
+|  ID |  C 02 |
 |  Atores |  Principal: Sistema |
 |  Descrição|  Processo da devolução da bicicleta |
 |  Pré-Condições|  Usuário cadastrado, bicicleta retirada do posto |

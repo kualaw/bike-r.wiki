@@ -1,7 +1,7 @@
 ## Especificação: Pagamento
 - Fernando Bastos Arbache || TIA: 31806211
 
-![image](https://user-images.githubusercontent.com/74515000/160302975-c691cef4-2f18-4ec5-a88f-b0489500c4c9.png)
+![image](https://user-images.githubusercontent.com/101070201/160305844-de2e9361-3c81-4205-899d-c94a59c5fcc5.png)
 
 | - |  Pagamento |
 | ------------------- | ------------------- |

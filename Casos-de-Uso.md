@@ -33,29 +33,4 @@
 
 ![image](https://user-images.githubusercontent.com/101070201/158861201-61377eef-999f-40da-ae0a-bd1d5f531855.png)
 
-# Caso de uso débito negado
-> Caso de uso principal até item H.
-* A) Banco -> Débito Negado: Envia mensagem de débito negado para o sistema.
-* B) Bike-r -> Débito Negado: envia mensagem de débito negado para usuário.
-* C) Bike-r -> Valor devido registrado: Armazena o valor da conta (valor do tempo de uso).
-* D) Bike-r -> Conta Trava até Divida ser paga: Congelamento da conta até o pagamento ser feito.
 
-![image](https://user-images.githubusercontent.com/101070201/158861284-8d83bbe9-4dda-4326-8b8d-366221918569.png)
-
-# Caso de uso excede tempo estimado
-* Caso de uso principal até item F.
-* A) Bike-r -> Timer excede Tempo de uso estimado: sistema detecta que o tempo passou do estimado pelo usuário.
-* B) Bike-r -> Requerimento de débito: O sistema faz a requisição para o banco com o valor de uso do tempo estimado pelo usuário.
-* C) Banco -> Debito Aprovado: Banco faz o débito do pagamento.
-* D) Bike-r -> Timer contando até uma hora: faz o requerimento de uma hora de uso para o banco.
-* E) Bike-r -> Retorno ao fluxo principal (caso G do caso de uso principal) no caso de devolução, e caso não haja a devolução o banco debita outro pagamento de uma hora (retorno ao caso B, deste caso de uso).
-
-![image](https://user-images.githubusercontent.com/101070201/158861331-d72d1c42-39c0-4f3c-b884-24470b4a5ebe.png)
-
-# Caso de uso principal Empresa parceira
-* A) Empresa Parceira -> Cadastra dados da empresa: Empresa se cadastra (Ação 2).
-* B) Bike-r -> Requerimento de validação de Conta: Sistema manda para o banco um requerimento (Ação 11). 
-* C) Empresa Parceira -> Informar Locais de Postos: Informa a localização dos seus postos (Ação 4). 
-* D) Bike-r -> Validar Locais de Postos: Valida se existem os postos e sua qualidade.
-* E) Empresa Parceira -> informar Taxas de Uso: Informa o preço do aluguel das bicicletas e informações fincaneiras.
-![image](https://user-images.githubusercontent.com/101070201/158861458-5d76741c-c289-4097-ad6d-beb9efe88c22.png)

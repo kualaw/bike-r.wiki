@@ -2,17 +2,6 @@
 - Nicolas Alteia Telles || TIA: 42010225
 
 ![image](https://user-images.githubusercontent.com/74515000/160302796-2fd75390-1157-4ce7-ac6a-1d6f99c4b8d2.png)
-| Primeiro cabeçalho  |  Segundo cabeçalho  |
-| ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-
-
-## Especificação: Retira bicicleta
-- Rodrygo Rogerio Vasconcellos || TIA: 42014492
-
-![image](https://user-images.githubusercontent.com/74515000/160305176-daf75a51-b195-4a52-8cf0-30202b288d8b.png)
-#
 
 | - |  Retira Bicicleta |
 | ------------------- | ------------------- |

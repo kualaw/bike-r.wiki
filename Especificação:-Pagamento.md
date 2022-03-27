@@ -6,7 +6,7 @@
 | - |  Pagamento |
 | ------------------- | ------------------- |
 |  ID |  C 04 |
-|  Atores |  Principal: Sistema <br/>Secundário: Banco|
+|  Atores |  Principal: Banco <br/>Secundário: Sistema|
 |  Descrição|  Processo de realização do pagamento |
 |  Pré-Condições|  Bicicleta devolvida |
 |  Prós-Condições|  Sistema efetua pagamento  |

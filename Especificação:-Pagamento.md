@@ -8,7 +8,7 @@
 |  ID |  C 04 |
 |  Atores |  Principal: Banco <br/>Secundário: Sistema|
 |  Descrição|  Processo de realização do pagamento |
-|  Pré-Condições|  Bicicleta devolvida |
+|  Pré-Condições|  Bicicleta devolvida ou<br/> tempo estimado excedido |
 |  Prós-Condições|  Sistema efetua pagamento  |
 #
 

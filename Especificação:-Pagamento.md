@@ -21,3 +21,7 @@
 6. Sistema: Recebe o estado do pagamento
 7. Sistema: Congela a conta caso não aprovado
 8. Sistema: Informa o cliente do congelamento
+
+* Fluxo Secundário | Caso o pagamento não processe
+1. Sistema: Congela a conta
+2. Sistema: Informa cliente do congelamento da conta

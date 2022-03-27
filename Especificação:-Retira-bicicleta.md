@@ -19,11 +19,11 @@
 2. Sistema: Para o timer
 3. Sistema: Solicita o pagamento (caso de uso Pagamento)
 
-*Fluxo Secundário | Timer Excedeu
+*Fluxo Secundário | Timer Excedeu e não devolveu a bicicleta
 1. Sistema: Verifica o timer
 2. Sistema: Solicita o pagamento do tempo decorrido
 3. Sistema: Reseta o timer para prazo 1 hora
-4. Sistema: Retorna para o Ponto 1
+4. Sistema: Retorna para o Ponto 1 (caso principal)
 
 
 

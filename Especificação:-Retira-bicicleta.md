@@ -2,7 +2,7 @@
 ## Especificação: Retira bicicleta
 - Rodrygo Rogerio Vasconcellos || TIA: 42014492
 
-![image](https://user-images.githubusercontent.com/74515000/160305416-535a762f-14c3-4a01-b323-fc2d08f30bc7.png)
+![image](https://user-images.githubusercontent.com/101070201/160305713-588945c1-07d4-4d6e-ba12-511b36ba3a0c.png)
 #
 
 | - |  Retira Bicicleta |

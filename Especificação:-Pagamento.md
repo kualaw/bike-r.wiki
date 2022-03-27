@@ -3,9 +3,21 @@
 
 ![image](https://user-images.githubusercontent.com/74515000/160302975-c691cef4-2f18-4ec5-a88f-b0489500c4c9.png)
 
-| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| - |  Pagamento |
 | ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Atores |  Célula de conteúdo |
-|  Atores |  Célula de conteúdo |
+|  ID |  C 04 |
+|  Atores |  Principal: Sistema <br/>Secundário: Banco|
+|  Descrição|  Processo de realização do pagamento |
+|  Pré-Condições|  Bicicleta devolvida |
+|  Prós-Condições|  Sistema efetua pagamento  |
+#
+
+* Fluxo Principal
+1. Sistema: Calcula o custo
+2. Sistema: envia o formulário com os dados de pagamento
+3. Banco: Recebe os dados do formulário
+4. Banco: processa o pagamento 
+5. Banco: Envia o resultado do pagamento
+6. Sistema: Recebe o estado do pagamento
+7. Sistema: Congela a conta caso não aprovado
+8. Sistema: Informa o cliente do congelamento

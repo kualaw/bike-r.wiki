@@ -1,2 +1,2 @@
 # Bike-R
-- https://github.com/kualaw/bike-r/wiki
+> [Home](https://github.com/kualaw/bike-r/wiki)

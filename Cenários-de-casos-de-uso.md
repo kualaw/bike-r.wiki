@@ -9,4 +9,6 @@
 4. Usuário: Processo de aluguel da bicicleta.
 5. Usuário: Processo de devolução da bicicleta.
 6. Usuário: Pagamento do uso da bicicleta.
-
+#
+# Dicionário de Atores em:
+> https://github.com/kualaw/bike-r/wiki/Dicion%C3%A1rio-de-Atores

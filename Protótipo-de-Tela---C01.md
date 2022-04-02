@@ -7,3 +7,11 @@ Nessa Página as Empresas Parceiras podem cadastrar seus postos de Bicicletas.
 ## Página principal
 
 ![image](https://user-images.githubusercontent.com/74374381/161360450-478a662c-46a1-4929-97d8-78adda038199.png)
+
+## Página Cadastrar novo Posto
+
+Nessa aba é onde as Empresas Parceiras fornecem as informações sobre os Postos.
+
+![image](https://user-images.githubusercontent.com/74374381/161360501-64e20aee-1adc-4142-b03e-242727150533.png)
+
+ 

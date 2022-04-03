@@ -1,3 +1,6 @@
+
+> Aluno: Rodrygo Rogerio Vasconcellos
+> Tia: 42014492
 # Retirada da bicicleta
 > Usuário retira a bicicleta num posto.
 

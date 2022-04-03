@@ -8,5 +8,6 @@
 ![image](https://user-images.githubusercontent.com/101070201/161453802-9b3694a1-c007-45c0-8334-80eba4960330.png)
 
 ### Bicicleta verificada e devolvida com sucesso
-![image](https://user-images.githubusercontent.com/101070201/161454013-07ca1638-55de-44c9-8e50-8e91a2bf682f.png)
+![image](https://user-images.githubusercontent.com/101070201/161454087-1287e3e4-e617-43f2-9f6c-5070e921baa8.png)
+
 

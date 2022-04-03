@@ -13,7 +13,7 @@
 # Especificações
 > [Cadastro do Posto](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Caso-Cadastra-Posto)<br/>
 > [Retirada](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Retira-bicicleta)<br/>
-> [Devolvolução](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-.Devolve-Bicicleta)<br/>
+> [Devolução](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-.Devolve-Bicicleta)<br/>
 > [Pagamento](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-.Pagamento)
 
 # Protótipos

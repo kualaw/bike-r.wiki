@@ -1,16 +1,16 @@
 ## Protótipo de Tela: Devolve Bicicleta - Usuário
 - Nicolas Alteia Telles || TIA: 42010225
 
-### Pagina de interface GPS (usuário pode pedir a devolução)
+### Pagina de interface GPS (usuário pode pedir a devolução).
 ![image](https://user-images.githubusercontent.com/101070201/161453574-75977e43-afc6-4e3e-9484-b726f570db7a.png)
 
-### Usuário solicitou o posto e o GPS retorna o posto mais próximo
+### Usuário solicita o posto mais próximo e o GPS retorna o posto mais próximo.
 ![image](https://user-images.githubusercontent.com/101070201/161453802-9b3694a1-c007-45c0-8334-80eba4960330.png)
 
-### Bicicleta verificada e devolvida com sucesso
+### Bicicleta verificada e devolvida com sucesso.
 ![image](https://user-images.githubusercontent.com/101070201/161454087-1287e3e4-e617-43f2-9f6c-5070e921baa8.png)
 
-### Bicicleta não devolvida e tempo excedido
+### Bicicleta não devolvida e tempo excedido.
 ![image](https://user-images.githubusercontent.com/101070201/161454427-084bcaf4-d7fc-43af-8ed5-b46f47fee826.png)
 
 

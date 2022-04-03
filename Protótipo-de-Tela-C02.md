@@ -10,4 +10,8 @@
 ### Bicicleta verificada e devolvida com sucesso
 ![image](https://user-images.githubusercontent.com/101070201/161454087-1287e3e4-e617-43f2-9f6c-5070e921baa8.png)
 
+### Bicicleta não devolvida e tempo excedido
+![image](https://user-images.githubusercontent.com/101070201/161454427-084bcaf4-d7fc-43af-8ed5-b46f47fee826.png)
+
+
 

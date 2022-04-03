@@ -3,3 +3,10 @@
 
 ### Pagina de interface GPS (usuário pode pedir a devolução)
 ![image](https://user-images.githubusercontent.com/101070201/161453574-75977e43-afc6-4e3e-9484-b726f570db7a.png)
+
+### Usuário solicitou o posto e o GPS retorna o posto mais próximo
+![image](https://user-images.githubusercontent.com/101070201/161453802-9b3694a1-c007-45c0-8334-80eba4960330.png)
+
+### Bicicleta verificada e devolvida com sucesso
+![image](https://user-images.githubusercontent.com/101070201/161454013-07ca1638-55de-44c9-8e50-8e91a2bf682f.png)
+

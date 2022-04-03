@@ -7,7 +7,7 @@
 
 | - |  Retira Bicicleta |
 | ------------------- | ------------------- |
-|  ID |  C 05 |
+|  ID |  C 03 |
 |  Atores |  Principal: Usuário <br/>Secundarios: Sistema (Bike-R), Empresa Parceira|
 |  Descrição|  Processo de alugar a bicicleta pelo usuário |
 |  Pré-Condições|  Usuário cadastrado, posto cadastrado |

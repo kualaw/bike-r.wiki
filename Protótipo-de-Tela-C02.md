@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/101070201/161453802-9b3694a1-c007-45c0-8334-80eba4960330.png)
 
 ### 3)Bicicleta verificada e devolvida com sucesso.
-![image](https://user-images.githubusercontent.com/101070201/161454087-1287e3e4-e617-43f2-9f6c-5070e921baa8.png)
+![image](https://user-images.githubusercontent.com/101070201/161455438-f083379b-02d8-4340-ba37-0adf764826e2.png)
 
 ### 4)Bicicleta não devolvida e tempo excedido.
 Caso devolvida, interface leva o usuário para a Tela 3

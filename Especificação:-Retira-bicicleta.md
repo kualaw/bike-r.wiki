@@ -2,7 +2,9 @@
 ## Especificação: Retira bicicleta
 - Rodrygo Rogerio Vasconcellos || TIA: 42014492
 
-![image](https://user-images.githubusercontent.com/101070201/160305713-588945c1-07d4-4d6e-ba12-511b36ba3a0c.png)
+
+![image](https://user-images.githubusercontent.com/74515000/164124197-d077503a-ead0-46fc-9b2f-1cc92cd4b713.png)
+
 #
 
 | - |  Retira Bicicleta |
@@ -15,26 +17,20 @@
 #
 
 * Fluxo Principal
-1. Usuário: Solicita o posto mais próximo posto para o sistema.
-2. Sistema: Recebe a solicitação. 
-3. Sistema: Recebe dados GPS do Usuário.
-4. Sistema: Verifica postos próximos ao Usuário.
-5. Sistema: Informa ao Usuário a localização dos postos mais próximos.
-6. Usuário: Recebe as informações pelo Sistema.
-7. Usuário: Informa tempo de uso.
-8. Sistema: Registra tempo estimado.
-9. Sistema: Calcula preço estimado.
-10. Sistema: Informa preço estimado.
-11. Usuário: Recebe custo estimado.
-12. Usuário: Anda até o Posto.
-13. Usuário: Escanceia QR Code.
-14. Usuário: Informa Bicicleta à ser retirada.
-15. Sistema: Registra bicicleta.
-16. Sistema: cria o formulário de liberação.
-17. Sistema: faz requisição da liberação.
-18. Empresa Parceira: Registra a liberação.
-19. Empresa Parceira: Avalia o formulário dos dados.
-20. Empresa Parceira: Libera a bicicleta.
-21. Empresa Parceira: Informa liberação.
-22. Sistema: Registra hora de liberação.
-23. Sistema: Inicia timer.
+1. Usuário: Solicita o posto mais próximo posto para o sistema e envia seus dados GPS.
+2. Sistema: Recebe a solicitação.
+3. Sistema: Busca os postos mais próximos do usuário. 
+4. Sistema: Informa ao Usuário a localização dos postos mais próximos baseados em suas distâncias por GPS.
+5. Usuário: Recebe as informações pelo Sistema.
+6. Usuário: Informa tempo de uso.
+7. Sistema: Registra tempo estimado.
+8. Sistema: Calcula preço estimado.
+9. Sistema: Informa preço estimado.
+10. Usuário: Recebe custo estimado.
+11. Usuário: Escanceia QR Code.
+12. Usuário: Informa Bicicleta à ser retirada.
+13. Sistema: Registra bicicleta.
+14. Sistema: cria o formulário de liberação.
+15. Sistema: faz requisição da liberação.
+16. Sistema: Registra hora de liberação.
+17. Sistema: Inicia timer.

@@ -11,7 +11,7 @@
 > [Dicionário](https://github.com/kualaw/bike-r/wiki/Dicion%C3%A1rio-de-Atores)<br/>
 
 # Classes de Domínio
-> [Diagrama]
+> [Diagrama](https://github.com/kualaw/bike-r/wiki/Diagrama-de-Classes)<br/>
 > [Dicionário]
 
 # Especificações

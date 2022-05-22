@@ -10,6 +10,10 @@
 > [Diagrama](https://github.com/kualaw/bike-r/wiki/Cen%C3%A1rios-de-casos-de-uso)<br/>
 > [Dicionário](https://github.com/kualaw/bike-r/wiki/Dicion%C3%A1rio-de-Atores)<br/>
 
+# Classes de Domínio
+> [Diagrama]
+> [Dicionário]
+
 # Especificações
 > [Cadastro do Posto](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Caso-Cadastra-Posto)<br/>
 > [Retirada](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Retira-bicicleta)<br/>

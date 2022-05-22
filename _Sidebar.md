@@ -12,7 +12,7 @@
 
 # Classes de Domínio
 > [Diagrama](https://github.com/kualaw/bike-r/wiki/Diagrama-de-Classes)<br/>
-> [Dicionário]
+> [Dicionário](https://github.com/kualaw/bike-r/wiki/Dicion%C3%A1rio)<br/>
 
 # Especificações
 > [Cadastro do Posto](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Caso-Cadastra-Posto)<br/>

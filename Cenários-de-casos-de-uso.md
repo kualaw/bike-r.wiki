@@ -1,6 +1,6 @@
 # Caso de uso Principal
 #
-![image](https://user-images.githubusercontent.com/74515000/160306101-5d7f4f2b-8103-45d0-9c4f-bbf4f038d13e.png)
+![Diagrama de Classes](https://user-images.githubusercontent.com/74374381/172482606-882f04c9-9773-4cb9-826e-4f54142e2e71.png)
 #
 * Fluxo Principal
 1. Empresa Parceira: Cadastro da empresa.

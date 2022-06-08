@@ -7,23 +7,24 @@
 | - |  Cadastra Posto  |
 | ------------------- | ------------------- |
 |  ID |  C 01 |
-|  Atores |  Principal: Empresa Parceira <br/>Secundario: Sistema (Bike-R)|
-|  Descrição|  Cadastra os postos no sistema |
-|  Pré-Condições|  Empresa parceira deve estar cadastrada |
-|  Prós-Condições|  Empresa terá um novo posto cadastrado |
+|  Atores |  Principal: Cliente <br/>Secundario: Sistema (Bike-R)|
+|  Descrição|  Informa os Postos próximos ao Cliente |
+|  Pré-Condições|  Cliente deve estar cadastrado |
+|  Prós-Condições|  nenhuma |
 #
 
 * Fluxo Principal
-1. Empresa Parceira: Solicita o cadastro de seu posto para o sistema.
-2. Sistema: Recebe solicitação, pede os dados pertinentes do posto para a empresa parceira. 
-3. Empresa Parceira: Informa os dados do posto.
-4. Sistema: Verifica a existência do Posto.
-5. Sistema: Efetua o cadastro do posto se ele não existir.
+1. Cliente: Solicita a visualização dos Postos próximos.  
+2. Sistema: Recebe solicitação, pede para utilizar a localização do dispositivo(GPS). 
+3. Cliente: Permite o uso da localização do dispositivo(GPS).
+4. Sistema: Recebe a Localização do Cliente.
+5. Sistema: Mostra todos os Postos próximos ao Cliente.
 
-* Fluxo Alternativo: Posto não existe (Começa do ponto 4 do fluxo principal)
-1. Sistema: Requer os dados do posto.
-2. Empresa Parceira: Informa novamente os dados.
-3. Sistema: Volta ao ponto 4 do fluxo principal.
+* Fluxo Alternativo: Cliente não permite o uso da localização do dispositivo(GPS) (Começa do ponto 3 do fluxo principal)
+1. Sistema: Fornece ao Cliente duas alternativas, uma barra de pesquisa para informar a localização e um mapa para escolher manualmente.
+2. Cliente: Escolhe uma das alternativas, Informa sua localização.
+3. Sistema: Recebe a Localização do Cliente.
+4. Sistema: Mostra todos os Postos próximos ao Cliente.
 
 
 

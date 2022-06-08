@@ -32,3 +32,6 @@
 15. Sistema: faz requisição da liberação.
 16. Sistema: Registra hora de liberação.
 17. Sistema: Libera Bicicleta.
+>----------------------------------------
+### Diagrama de Sequência
+![image](https://user-images.githubusercontent.com/74515000/172516949-80091f6f-99e2-4542-874f-4262bf83dfbc.png)

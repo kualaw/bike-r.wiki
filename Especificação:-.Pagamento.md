@@ -25,3 +25,10 @@
 * Fluxo Secundário | Caso o pagamento não processe (Sai do ponto 6 do fluxo principal)
 1. Sistema: Congela a conta
 2. Sistema: Informa cliente do congelamento da conta
+
+
+***
+
+## Diagrama de Sequencia
+![Captura de Tela 2022-06-07 às 21 47 34](https://user-images.githubusercontent.com/9025599/172508275-ade48472-3af5-497e-88f1-3772790ba790.png)
+

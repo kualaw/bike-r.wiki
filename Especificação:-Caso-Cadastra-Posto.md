@@ -1,10 +1,10 @@
-## Especificação: Caso Cadastra Posto
+## Especificação: Consulta Postos Próximos 
 - Guilherme Crosera Lobo || TIA: 42007178
 
 ![image](https://user-images.githubusercontent.com/74515000/160302959-7c410697-8c67-4a4a-af22-21eead423667.png)
 #
 
-| - |  Cadastra Posto  |
+| - |  Consulta Postos Próximos  |
 | ------------------- | ------------------- |
 |  ID |  C 01 |
 |  Atores |  Principal: Cliente <br/>Secundario: Sistema (Bike-R)|

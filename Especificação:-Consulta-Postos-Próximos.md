@@ -1,7 +1,8 @@
 ## Especificação: Consulta Postos Próximos 
 - Guilherme Crosera Lobo || TIA: 42007178
 
-![image](https://user-images.githubusercontent.com/74515000/160302959-7c410697-8c67-4a4a-af22-21eead423667.png)
+![Fluxograma Consultar Postos Proximos](https://user-images.githubusercontent.com/74374381/172530628-3aa5a13c-e7ed-4343-97a6-ac25968b325b.png)
+
 #
 
 | - |  Consulta Postos Próximos  |

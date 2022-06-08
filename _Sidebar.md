@@ -15,7 +15,7 @@
 > [Dicionário](https://github.com/kualaw/bike-r/wiki/Dicion%C3%A1rio)<br/>
 
 # Especificações
-> [Consulta Postos Próximos](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Caso-Cadastra-Posto)<br/>
+> [Consulta Postos Próximos](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Consulta-Postos-Próximos)<br/>
 > [Retirada](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-Retira-bicicleta)<br/>
 > [Devolução](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-.Devolve-Bicicleta)<br/>
 > [Pagamento](https://github.com/kualaw/bike-r/wiki/Especifica%C3%A7%C3%A3o:-.Pagamento)

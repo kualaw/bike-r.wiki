@@ -28,8 +28,3 @@
 
 
 ***
-
-
-## Diagrama de Sequência
-
-![Captura de Tela 2022-06-07 às 21 54 01](https://user-images.githubusercontent.com/9025599/172508469-0b840ccc-59e3-44bc-b532-d020c8270763.png)

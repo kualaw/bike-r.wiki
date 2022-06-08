@@ -31,4 +31,3 @@
 14. Sistema: cria o formulário de liberação.
 15. Sistema: faz requisição da liberação.
 16. Sistema: Registra hora de liberação.
-17. Sistema: Inicia timer.

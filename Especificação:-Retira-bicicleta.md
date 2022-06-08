@@ -3,8 +3,6 @@
 - Rodrygo Rogerio Vasconcellos || TIA: 42014492
 
 
-![image](https://user-images.githubusercontent.com/74515000/164124197-d077503a-ead0-46fc-9b2f-1cc92cd4b713.png)
-
 #
 
 | - |  Retira Bicicleta |

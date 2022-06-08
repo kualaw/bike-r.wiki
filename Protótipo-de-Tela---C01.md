@@ -24,7 +24,7 @@ Cliente não permitiu o uso do GPS.
 
 O sistema retorna os Postos próximos ao Cliente.
 
-![image](https://user-images.githubusercontent.com/74374381/172534323-22584150-9b5d-4727-b5b7-658c66c39c58.png)
+![DDDDDDDDDDDDDD](https://user-images.githubusercontent.com/74374381/172535091-4ab22d44-df10-4073-b592-a385c69861c4.png)
 
 
 

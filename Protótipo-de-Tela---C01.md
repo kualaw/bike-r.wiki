@@ -1,30 +1,31 @@
 Guilherme Crosera Lobo || TIA: 42007178
 
-# Cadastro do Posto
+# Consultar Postos próximos 
 
-Nessa Página as Empresas Parceiras podem cadastrar seus postos de Bicicletas.
+Nessa Página os Clientes podem verificar os Postos próximos a eles.
 
 ## Página principal
 
 ![image](https://user-images.githubusercontent.com/74374381/161360651-5360d8cc-a8eb-4aeb-aca1-a3040522e6dc.png)
 
-## Página Cadastrar novo Posto
+## Página Consultar Postos próximos 1
 
-Nessa aba é onde as Empresas Parceiras fornecem as informações sobre os Postos.
+Sistema pede o uso da localização do dispositivo(GPS).
 
-![image](https://user-images.githubusercontent.com/74374381/161360662-7bb07073-3812-4149-b2af-2b0125d875ae.png)
+![AAAAAAAAA](https://user-images.githubusercontent.com/74374381/172533680-6ba41dc7-e23a-4a8f-9070-7ca17c45874f.png)
 
-## Página Cadastro Efetivado
+## Página Consultar Postos próximos 2
 
-O Posto foi reconhecido e cadastrado no Sistema.
+Cliente não permitiu o uso do GPS. 
 
-![image](https://user-images.githubusercontent.com/74374381/161360671-dd939bc3-7763-48dc-ad0f-f20f06d805b0.png)
+![BBBBBBBBBBBB](https://user-images.githubusercontent.com/74374381/172533777-4b471f0e-0168-40c8-a060-c0884461db04.png)
 
-## Página Cadastro não Efetivado
+## Página Localização dos Postos Próximos 
 
-O Posto não foi reconhecido e nem cadastrado no Sistema.
+O sistema retorna os Postos próximos ao Cliente.
 
-![image](https://user-images.githubusercontent.com/74374381/161360680-7724f45f-17ca-4c5d-bf17-a25c8227c3ca.png)
+![image](https://user-images.githubusercontent.com/74374381/172534323-22584150-9b5d-4727-b5b7-658c66c39c58.png)
+
 
 
 

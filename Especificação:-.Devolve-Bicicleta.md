@@ -1,7 +1,7 @@
 ## Especificação: Devolve Bicicleta - Usuário
 - Nicolas Alteia Telles || TIA: 42010225
 
-![image](https://user-images.githubusercontent.com/74515000/160302796-2fd75390-1157-4ce7-ac6a-1d6f99c4b8d2.png)
+![image](https://user-images.githubusercontent.com/101070201/173125004-9f112bcc-b582-47e2-98c2-55455eff6d7f.png)
 
 | - |  Retira Bicicleta |
 | ------------------- | ------------------- |

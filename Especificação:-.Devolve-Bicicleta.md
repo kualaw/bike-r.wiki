@@ -13,9 +13,10 @@
 #
 
 * Fluxo Principal
-1. Sistema: verifica a devolução
-2. Sistema: Para o timer
-3. Sistema: Solicita o pagamento (caso de uso Pagamento)
+1. Cliente: Solicita Devolução
+2. Sistema: verifica a devolução
+3. Sistema: Para o timer
+4. Sistema: Solicita o pagamento (caso de uso Pagamento)
 
 * Fluxo Secundário | Timer Excedeu e não devolveu a bicicleta
 1. Sistema: Verifica o timer
